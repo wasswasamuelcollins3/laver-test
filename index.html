@@ -2,61 +2,79 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-    <title>Laver Transformation Ministries | Christian Church in Wamala</title>
-    
-    <!-- SEO Meta Tags -->
-    <meta name="description" content="Laver Transformation Ministries is a welcoming Christian church in Wamala, Uganda. Join us for worship services, youth ministry, community outreach, and spiritual growth through Biblical teaching.">
-    <meta name="keywords" content="church, christian church, Wamala church, worship service, ministry, community outreach, Bible study">
-    <meta name="author" content="Laver Transformation Ministries">
-    <meta name="robots" content="index, follow">
-    
-    <!-- Open Graph / Social Media Meta Tags -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Laver Transformation Ministries | Christian Church in Wamala">
-    <meta property="og:description" content="Transform lives through Christ's love. Join our welcoming community for worship, youth ministry, and spiritual growth in Wamala.">
-    <meta property="og:image" content="https://lavertransformation.org/src/church-image.jpg">
-    <meta property="og:url" content="https://lavertransformation.org">
-    <meta property="og:site_name" content="Laver Transformation Ministries">
-    
-    <!-- Twitter Card Meta Tags -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Laver Transformation Ministries | Christian Church in Wamala">
-    <meta name="twitter:description" content="Transform lives through Christ's love. Join our welcoming community for worship, youth ministry, and spiritual growth in Wamala.">
-    <meta name="twitter:image" content="https://lavertransformation.org/src/church-image.jpg">
-    
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    
-    <!-- Preload Critical Resources -->
-    <link rel="preload" href="styles.css" as="style">
-    <link rel="preload" href="src/assets/css/nav-styles.css" as="style">
-    <link rel="preload" href="src/church-image.jpg" as="image" media="(min-width: 768px)">
-    <link rel="preload" href="src/church-image-mobile.jpg" as="image" media="(max-width: 767px)">
-    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/webfonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
-    
-    <!-- Google Fonts with display swap -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Laver Transformation Ministries</title>
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-    
-    <!-- Font Awesome Optimized -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" media="print" onload="this.media='all'" crossorigin>
-    
-    <!-- Stylesheets -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="src/assets/css/loading-states.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="src/assets/css/loading-states.css">
     <link rel="stylesheet" href="src/assets/css/print-styles.css" media="print">
-    <link rel="stylesheet" href="src/assets/css/image-optimization.css" media="print" onload="this.media='all'">
-    <link rel="stylesheet" href="src/assets/css/social-share.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="src/assets/css/image-optimization.css">
+    <link rel="stylesheet" href="src/assets/css/social-share.css">
     <link rel="stylesheet" href="src/assets/css/mobile-menu.css">
     <link rel="stylesheet" href="src/assets/css/dark-mode.css">
     <link rel="stylesheet" href="src/assets/css/church-hero.css">
     <link rel="stylesheet" href="src/assets/css/nav-styles.css">
     <!-- Font Awesome for icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- Preload critical resources for performance -->
+    <link rel="preload" href="src/church-image.jpg" as="image">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="src/assets/images/favicon.png">
+
+        <!-- Structured Data: Organization & Events -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Laver Transformation Ministries",
+            "url": "https://yourdomain.com/",
+            "logo": "https://yourdomain.com/src/church-image.jpg",
+            "sameAs": [
+                "https://facebook.com/yourchurch",
+                "https://twitter.com/yourchurch"
+            ],
+            "contactPoint": {
+                "@type": "ContactPoint",
+                "telephone": "+256-000-000-000",
+                "contactType": "customer service"
+            }
+        }
+        </script>
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Event",
+            "name": "Prayer & Worship Night",
+            "startDate": "2025-10-05T18:00:00+03:00",
+            "endDate": "2025-10-05T20:00:00+03:00",
+            "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+            "eventStatus": "https://schema.org/EventScheduled",
+            "location": {
+                "@type": "Place",
+                "name": "Main Sanctuary",
+                "address": {
+                    "@type": "PostalAddress",
+                    "streetAddress": "Wamala Katoke Road",
+                    "addressLocality": "Wamala",
+                    "addressCountry": "UG"
+                }
+            },
+            "organizer": {
+                "@type": "Organization",
+                "name": "Laver Transformation Ministries",
+                "url": "https://yourdomain.com/"
+            },
+            "image": [
+                "https://yourdomain.com/src/church-image.jpg"
+            ],
+            "description": "Join us for an evening dedicated to prayer, worship, and seeking God's presence. October 5, 6:00 PM at Main Sanctuary"
+        }
+        </script>
 
     <!-- Add IntersectionObserver polyfill for older browsers -->
     <script src="https://polyfill.io/v3/polyfill.min.js?features=IntersectionObserver"></script>
@@ -68,61 +86,15 @@
     <script src="src/assets/js/image-optimization.js" defer></script>
     <script src="src/assets/js/social-share.js" defer></script>
     <script src="src/assets/js/about-section.js" defer></script>
-    <script src="src/assets/js/form-validation.js" defer></script>
-
-    <!-- Structured Data -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Church",
-        "name": "Laver Transformation Ministries",
-        "image": "https://lavertransformation.org/src/church-image.jpg",
-        "description": "A welcoming Christian church in Wamala, Uganda, focused on transforming lives through Christ's love.",
-        "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Wamala Katoke Road",
-            "addressLocality": "Wamala",
-            "addressRegion": "Wamala District",
-            "addressCountry": "Uganda"
-        },
-        "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": "YOUR_LATITUDE",
-            "longitude": "YOUR_LONGITUDE"
-        },
-        "url": "https://lavertransformation.org",
-        "telephone": "+256XXXXXXXXX",
-        "sameAs": [
-            "https://facebook.com/lavertransformation",
-            "https://twitter.com/lavertransform",
-            "https://instagram.com/lavertransformation"
-        ],
-        "openingHours": [
-            "Su 09:00-12:00",
-            "We 18:00-20:00"
-        ],
-        "events": {
-            "@type": "Event",
-            "name": "Sunday Worship Service",
-            "startDate": "2025-09-29T09:00",
-            "endDate": "2025-09-29T12:00",
-            "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-            "eventStatus": "https://schema.org/EventScheduled"
-        }
-    }
-    </script>
 </head>
 <body>
-    <!-- Skip Link -->
-    <a href="#main-content" class="skip-link">Skip to main content</a>
-    
     <!-- Header/Navigation -->
     <header class="nav-container">
         <div class="scroll-progress"></div>
         <nav class="nav" id="main-nav">
             <a href="#home" class="logo">
                 <i class="fas fa-church logo-icon"></i>
-                <span class="logo-text">Laver Transformation</span>
+                <span class="logo-text"><h1>Laver Transformation Ministries</h1></span>
             </a>
             
             <ul class="nav-links">
@@ -155,26 +127,29 @@
                 <a href="#services" class="nav-btn nav-btn-primary">Join Us Sunday</a>
             </div>
 
-            <button 
-                class="mobile-menu" 
-                aria-label="Toggle Menu" 
-                aria-expanded="false"
-                aria-controls="mobile-nav-menu"
-            >
+            <button class="mobile-menu" aria-label="Toggle Menu">
                 <i class="fas fa-bars"></i>
             </button>
-        </nav>
+
     </header>
 
     <!-- Church Hero Section -->
-    <section id="home" class="church-hero">
+    <section id="home" class="church-hero" data-lazy-load>
         <picture>
+            <source srcset="src/church-image-1920x600.webp" type="image/webp" media="(min-width: 1200px)">
+            <source srcset="src/church-image-1200x600.webp" type="image/webp" media="(min-width: 768px)">
+            <source srcset="src/church-image-768x400.webp" type="image/webp" media="(max-width: 767px)">
+            <source srcset="src/church-image-1920x600.jpg" type="image/jpeg" media="(min-width: 1200px)">
+            <source srcset="src/church-image-1200x600.jpg" type="image/jpeg" media="(min-width: 768px)">
+            <source srcset="src/church-image-768x400.jpg" type="image/jpeg" media="(max-width: 767px)">
             <img 
-                src="src/assets/images/hero/church-hero.jpg" 
-                alt="Laver Transformation Ministries at sunset" 
+                src="src/church-image-1920x600.jpg" 
+                alt="Laver Transformation Ministries at sunset, hero banner" 
                 class="church-hero__image"
-                loading="eager"
-                fetchpriority="high"
+                loading="lazy"
+                width="1920" height="600"
+                data-optimized
+                aria-label="Church hero image"
             >
         </picture>
         <div class="church-hero__overlay"></div>
@@ -190,40 +165,46 @@
 
     <!-- About Section -->
     <section id="about" class="about">
-        <div class="container">
-            <div class="section-header">
-                <h2>About Our Church</h2>
-                <p>Laver Transformation Ministries is a vibrant community of believers in Wamala, dedicated to transforming lives through the Word of God and the power of His love. We are a place where faith comes alive, where worship is heartfelt, and where everyone is welcome to experience God's presence. Through dynamic worship, practical Biblical teaching, and authentic relationships, we strive to make a lasting impact in our community and beyond.</p>
-                
-                <p>Founded in [insert founding year], our church began with a small fellowship of passionate Christians and has grown into a strong family of faith. We are committed to raising disciples, nurturing families, and serving our community with compassion. Our doors are open to all who seek spiritual growth, meaningful connections, and a deeper relationship with God. Together, we're building a community where lives are transformed, hope is restored, and God's love is shared with everyone.</p>
-            </div>
-
-            <div class="about-grid">
-                <div class="mission">
-                    <h3>Our Mission</h3>
-                    <p>To transform lives, restore hope, and equip believers to walk in God's purpose..</p>
-                    <div class="location">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <span>Wamala, along Wamala Katoke Road</span>
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Laver Transformation Ministries</h3>
+                    <p>A place of spiritual growth and transformation in Wamala.</p>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Wamala, along Wamala Katoke Road</p>
+                        <p><i class="fas fa-phone"></i> +256 XXX XXX XXX</p>
+                        <p><i class="fas fa-envelope"></i> info@lavertransformation.org</p>
+                    </div>
+                    <div class="footer-social">
+                        <a href="https://facebook.com/yourchurch" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://twitter.com/yourchurch" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://instagram.com/yourchurch" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://youtube.com/yourchurch" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
                     </div>
                 </div>
-
-                <div class="features">
-                    <div class="feature-card">
-                        <i class="fas fa-heart"></i>
-                        <h4>Loving Community</h4>
-                        <p>A welcoming family where everyone belongs and grows together in faith.</p>
-                    </div>
-                    <div class="feature-card">
-                        <i class="fas fa-book-open"></i>
-                        <h4>Biblical Teaching</h4>
-                        <p>Grounded in Scripture with practical application for daily living and spiritual growth.</p>
-                    </div>
-                    <div class="feature-card">
-                        <i class="fas fa-users"></i>
-                        <h4>Active Ministry</h4>
-                        <p>Engaging ministries for all ages, especially our vibrant youth community.</p>
-                    </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#ministries">Ministries</a></li>
+                        <li><a href="#leadership">Leadership</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="service-times">
+                    <h4>Service Times</h4>
+                    <ul>
+                        <li>Sunday: 9:00 AM - 12:00 PM</li>
+                        <li>Wednesday: 6:00 PM - 8:00 PM</li>
+                        <li>Friday: 6:00 PM - 8:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Laver Transformation Ministries. All rights reserved.</p>
+            </div>
+        </footer>
                 </div>
             </div>
         </div>
@@ -862,120 +843,66 @@
             <div class="gallery-grid">
                 <!-- Gallery items will be populated with actual church photos -->
                 <div class="gallery-item" data-category="worship">
-                    <picture>
-                        <source data-srcset="src/assets/gallery/gallery-1.webp" type="image/webp">
-                        <source data-srcset="src/assets/gallery/gallery-1.jpg" type="image/jpeg">
-                        <img 
-                            src="src/assets/gallery/placeholder-1.jpg" 
-                            data-src="src/assets/gallery/gallery-1.jpg" 
-                            alt="Sunday Worship Service"
-                            loading="lazy"
-                            class="blur-load">
-                    </picture>
+                    <img src="src/assets/gallery/placeholder-1.jpg" alt="Sunday Worship Service" loading="lazy" aria-label="Sunday Worship Service">
                     <div class="gallery-overlay">
                         <h4>Sunday Worship Service</h4>
                         <p>A moment of praise and worship</p>
-                        <a href="src/assets/gallery/gallery-1.jpg" class="gallery-zoom">
+                        <a href="src/assets/gallery/placeholder-1.jpg" class="gallery-zoom" aria-label="Zoom Sunday Worship Service">
                             <i class="fas fa-search-plus"></i>
                         </a>
                     </div>
                 </div>
                 
                 <div class="gallery-item" data-category="events">
-                    <picture>
-                        <source data-srcset="src/assets/gallery/gallery-2.webp" type="image/webp">
-                        <source data-srcset="src/assets/gallery/gallery-2.jpg" type="image/jpeg">
-                        <img 
-                            src="src/assets/gallery/placeholder-2.jpg" 
-                            data-src="src/assets/gallery/gallery-2.jpg" 
-                            alt="Community Outreach"
-                            loading="lazy"
-                            class="blur-load">
-                    </picture>
+                    <img src="src/assets/gallery/placeholder-2.jpg" alt="Community Outreach" loading="lazy" aria-label="Community Outreach">
                     <div class="gallery-overlay">
                         <h4>Community Outreach</h4>
                         <p>Serving our local community</p>
-                        <a href="src/assets/gallery/gallery-2.jpg" class="gallery-zoom">
+                        <a href="src/assets/gallery/placeholder-2.jpg" class="gallery-zoom" aria-label="Zoom Community Outreach">
                             <i class="fas fa-search-plus"></i>
                         </a>
                     </div>
                 </div>
                 
                 <div class="gallery-item" data-category="community">
-                    <picture>
-                        <source data-srcset="src/assets/gallery/gallery-3.webp" type="image/webp">
-                        <source data-srcset="src/assets/gallery/gallery-3.jpg" type="image/jpeg">
-                        <img 
-                            src="src/assets/gallery/placeholder-3.jpg" 
-                            data-src="src/assets/gallery/gallery-3.jpg" 
-                            alt="Fellowship Gathering"
-                            loading="lazy"
-                            class="blur-load">
-                    </picture>
+                    <img src="src/assets/gallery/placeholder-3.jpg" alt="Fellowship Gathering" loading="lazy" aria-label="Fellowship Gathering">
                     <div class="gallery-overlay">
                         <h4>Fellowship Gathering</h4>
                         <p>Building relationships in Christ</p>
-                        <a href="src/assets/gallery/gallery-3.jpg" class="gallery-zoom">
+                        <a href="src/assets/gallery/placeholder-3.jpg" class="gallery-zoom" aria-label="Zoom Fellowship Gathering">
                             <i class="fas fa-search-plus"></i>
                         </a>
                     </div>
                 </div>
                 
                 <div class="gallery-item" data-category="youth">
-                    <picture>
-                        <source data-srcset="src/assets/gallery/gallery-4.webp" type="image/webp">
-                        <source data-srcset="src/assets/gallery/gallery-4.jpg" type="image/jpeg">
-                        <img 
-                            src="src/assets/gallery/placeholder-4.jpg" 
-                            data-src="src/assets/gallery/gallery-4.jpg" 
-                            alt="Youth Ministry"
-                            loading="lazy"
-                            class="blur-load">
-                    </picture>
+                    <img src="src/assets/gallery/placeholder-4.jpg" alt="Youth Ministry" loading="lazy" aria-label="Youth Ministry">
                     <div class="gallery-overlay">
                         <h4>Youth Ministry</h4>
                         <p>Empowering the next generation</p>
-                        <a href="src/assets/gallery/gallery-4.jpg" class="gallery-zoom">
+                        <a href="src/assets/gallery/placeholder-4.jpg" class="gallery-zoom" aria-label="Zoom Youth Ministry">
                             <i class="fas fa-search-plus"></i>
                         </a>
                     </div>
                 </div>
                 
                 <div class="gallery-item" data-category="events">
-                    <picture>
-                        <source data-srcset="src/assets/gallery/gallery-5.webp" type="image/webp">
-                        <source data-srcset="src/assets/gallery/gallery-5.jpg" type="image/jpeg">
-                        <img 
-                            src="src/assets/gallery/placeholder-5.jpg" 
-                            data-src="src/assets/gallery/gallery-5.jpg" 
-                            alt="Special Event"
-                            loading="lazy"
-                            class="blur-load">
-                    </picture>
+                    <img src="src/assets/gallery/placeholder-5.jpg" alt="Special Event at Laver Transformation Ministries" loading="lazy" aria-label="Special Event at Laver Transformation Ministries">
                     <div class="gallery-overlay">
                         <h4>Special Event</h4>
                         <p>Celebrating God's faithfulness</p>
-                        <a href="src/assets/gallery/gallery-5.jpg" class="gallery-zoom">
+                        <a href="src/assets/gallery/placeholder-5.jpg" class="gallery-zoom">
                             <i class="fas fa-search-plus"></i>
                         </a>
                     </div>
                 </div>
                 
                 <div class="gallery-item" data-category="worship">
-                    <picture>
-                        <source data-srcset="src/assets/gallery/gallery-6.webp" type="image/webp">
-                        <source data-srcset="src/assets/gallery/gallery-6.jpg" type="image/jpeg">
-                        <img 
-                            src="src/assets/gallery/placeholder-6.jpg" 
-                            data-src="src/assets/gallery/gallery-6.jpg" 
-                            alt="Praise Team"
-                            loading="lazy"
-                            class="blur-load">
-                    </picture>
+                    <img src="src/assets/gallery/placeholder-6.jpg" alt="Praise Team leading worship at Laver Transformation Ministries" loading="lazy" aria-label="Praise Team leading worship at Laver Transformation Ministries">
                     <div class="gallery-overlay">
                         <h4>Praise Team</h4>
                         <p>Leading the congregation in worship</p>
-                        <a href="src/assets/gallery/gallery-6.jpg" class="gallery-zoom">
+                        <a href="src/assets/gallery/placeholder-6.jpg" class="gallery-zoom">
                             <i class="fas fa-search-plus"></i>
                         </a>
                     </div>
@@ -994,16 +921,7 @@
             <div class="sermons-grid">
                 <div class="sermon-card">
                     <div class="sermon-thumbnail">
-                        <picture>
-                            <source data-srcset="src/assets/sermons/sermon-1.webp" type="image/webp">
-                            <source data-srcset="src/assets/sermons/sermon-1.jpg" type="image/jpeg">
-                            <img 
-                                src="src/assets/placeholder-sermon.jpg" 
-                                data-src="src/assets/sermons/sermon-1.jpg" 
-                                alt="Sermon Thumbnail"
-                                loading="lazy"
-                                class="blur-load">
-                        </picture>
+                        <img src="src/assets/placeholder-sermon.jpg" alt="Sermon Thumbnail">
                         <span class="sermon-duration">45:20</span>
                     </div>
                     <div class="sermon-content">
@@ -1053,16 +971,7 @@
                 
                 <div class="sermon-card">
                     <div class="sermon-thumbnail">
-                        <picture>
-                            <source data-srcset="src/assets/sermons/sermon-3.webp" type="image/webp">
-                            <source data-srcset="src/assets/sermons/sermon-3.jpg" type="image/jpeg">
-                            <img 
-                                src="src/assets/placeholder-sermon.jpg" 
-                                data-src="src/assets/sermons/sermon-3.jpg" 
-                                alt="Sermon Thumbnail"
-                                loading="lazy"
-                                class="blur-load">
-                        </picture>
+                        <img src="src/assets/placeholder-sermon.jpg" alt="Sermon Thumbnail">
                         <span class="sermon-duration">42:30</span>
                     </div>
                     <div class="sermon-content">
@@ -1106,7 +1015,7 @@
                         <p class="event-time"><i class="far fa-clock"></i> 9:00 AM - 12:00 PM</p>
                         <p class="event-location"><i class="fas fa-map-marker-alt"></i> Main Sanctuary</p>
                         <p class="event-description">Join us for a powerful time of worship, prayer, and the Word.</p>
-                        <a href="#" class="btn btn-outline">Learn More</a>
+                        <a href="#" class="btn btn-outline" rel="noopener noreferrer" target="_blank">Learn More</a>
                     </div>
                 </div>
                 <div class="event-card" data-sharable data-share-title="Bible Study at Laver Transformation Ministries" data-share-description="Join us for our Mid-week Bible study focused on spiritual growth and understanding. September 27, 7:00 PM at Fellowship Hall">

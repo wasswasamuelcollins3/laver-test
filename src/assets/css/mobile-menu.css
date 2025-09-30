@@ -1,14 +1,13 @@
 /* Mobile Menu Styles */
 .mobile-menu {
     display: none;
+    position: relative;
+    width: 30px;
+    height: 24px;
     background: none;
-    border: 2px solid transparent;
-    padding: 0.5rem;
-    font-size: 1.5rem;
-    color: var(--color-spiritual);
+    border: none;
     cursor: pointer;
-    border-radius: 4px;
-    transition: border-color 0.2s, box-shadow 0.2s;
+    padding: 0;
     z-index: 1001;
 }
 
